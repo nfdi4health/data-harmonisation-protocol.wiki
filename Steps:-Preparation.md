@@ -22,6 +22,6 @@ We will prepare a harmonised data dictionary (included variables will be represe
 
 Based on this, we will also prepare data dictionaries, specific to each pilot project and each study (this would give the DHOs guidance on the data that they have to feed into harmonizR). These will be needed by DHOs to create the project-specific datasets containing the source variables we need to derive the harmonised variables. This needs to be study-specific because source variables may differ by study. 
 
-#### 3. Prepare overall and study-specific harmonisation guide   
+#### 4. Prepare overall and study-specific harmonisation guide   
 
 After we have received all the necessary information about the variables from the studies, a harmonisation guide will be created. Each DHO will receive a study-specific guide containing a list of all variables to be harmonised per pilot project and documentation of the harmonisation process with harmonizR. In case harmonizR does not work in a specific study, this report will contain the necessary instructions to harmonise the variables in their usual statistical program.  
