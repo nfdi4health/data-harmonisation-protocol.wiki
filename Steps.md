@@ -1,0 +1,93 @@
+# Preparation
+## 1 . Collect metadata of the variables 
+The first step will be the collection of metadata of the variables required for the three pilot 
+projects. For this, we modified the excel template “Standard_DataSchema_Metadata.xlsx”
+originally developed by Maelstrom, which on the first two spreadsheets “Read me” and 
+“Standard DS metadata” gives instructions on how to fill out each column in the third 
+spreadsheet “Variables”, where all necessary information on the variable availability and 
+format is inquired (NFDI4Health). We specifically ask the study DHOs to provide alternative 
+solutions, if variables are not available in the exact format we are inquiring for (DHOs). This will 
+give us the chance to explore alternative harmonisation rules in the next step and, if necessary, 
+to resolve questions about the variable metadata of individual studies with the respective DHOs
+at this stage. We will ask DHOs to return the filled template within one-month time. A fourth 
+spreadsheet “Categories” is also part of the Maelstrom template but was removed for the metadata collection. However, representatives of Use Cases 5.1 and 5.2 will complete this 
+information based on the information given by the DHOs in the spreadsheet “Variables”. 
+
+## 2. Define harmonisation strategy for each variable (task NFDI4Health) 
+
+Based on the filled template “Standard_DataSchema_Metadata.xlsx” Use Cases 5.1 and 5.2 will evaluate the availability and compatibility of the variables across the studies. The aim of the second excel template “Standard_Data_Processing_Elements_Metadata_Original.xlsx”, provided by Maelstrom, is the processing of the collected variable metadata, so that the R program “harmonizR” can handle the input dataset. We will fill out the second excel template (NFDI4Health). The first two spreadsheets “Read me” and “Standard proc. elem. metadata" will give the necessary instructions on how to fill in the third spreadsheet “Processing elements”. This spreadsheet lists all variables (Data schema – DS variables), which were collected with the first excel template, but provides the so-called processing elements in a format which enables the further processing via harmonizR. For this, harmonization rules must be defined, described in the respective column in this spreadsheet. Because variables may vary across studies, and the needed variables and study population may also differ between the three pilot projects, this excel template will be generated per study and per pilot project. At this stage, additional feedback rounds with the studies will take place as needed to check our entries (DHOs). The Use Cases will send the filled document(s) to the DHOs (one per pilot project the DHO is contributing to) together with all other harmonisation documents (see Step 5). 
+
+## 3. Prepare data dictionaries 
+
+We will prepare a harmonised data dictionary (included variables will be represented in the produced dataset after harmonisation with harmonizR). It can serve as an overview but also later for controlling against the data dictionary produced by harmonizR – to make sure the dataset is exactly as we need it. 
+
+Based on this, we will also prepare data dictionaries, specific to each pilot project and each study (this would give the DHOs guidance on the data that they have to feed into harmonizR). These will be needed by DHOs to create the project-specific datasets containing the source variables we need to derive the harmonised variables. This needs to be study-specific because source variables may differ by study. 
+
+## 4. Prepare overall and study-specific harmonisation guide   
+
+After we have received all the necessary information about the variables from the studies, a harmonisation guide will be created. Each DHO will receive a study-specific guide containing a list of all variables to be harmonised per pilot project and documentation of the harmonisation process with harmonizR. In case harmonizR does not work in a specific study, this report will contain the necessary instructions to harmonise the variables in their usual statistical program.  
+
+# Harmonisation
+
+## 5. Provide harmonisation material to DHOs  
+
+The following material created previously and described in the preparation section constitute harmonisation material and will be sent to the data manager or responsible person for the data harmonisation of each DHO: 
+
+Pilot- and study-specific processing elements spreadsheets (see Step 2)  
+
+Pilot- and study-specific data dictionaries (see Step 3) 
+
+Pilot- and study-specific harmonisation guides (see Step 4)  
+
+Instructions for using the R package harmonizR (adapted from Maelstrom and including links with all necessary resources) 
+
+All study-specific material will contain the number of the pilot study and the name of the study at the end of the file name (e.g., “Standard_Data_Processing_Elements_Metadata_5.1.1_NAKO.xlsx”).
+
+## 6. Data harmonisation (task DHOs) 
+
+DHOs will first prepare a dataset per pilot project including only the variables needed to conduct the pilot projects (provided in the pilot- and study-specific data dictionaries). In these created datasets, the variable names, value Type, units and categories should match those reported on the first excel template “Standard_DataSchema_Metadata.xlsx”. These datasets will then be the starting point for the data harmonisation. 
+
+ 
+
+DHOs will then follow the instructions for data harmonisation with the R package harmonizR and will use the datasets created above as the basis for the harmonisation. The harmonisation will be performed by pilot project by uploading the corresponding dataset and processing elements spreadsheet into R and running the R package. The NFDI4Health Use Cases 5.1 and 5.2 will be available for feedback rounds in case of troubleshooting. If for any reason the harmonisation is not working using harmonizR, the study-specific harmonisation guide may be used to perform manual harmonisation. 
+
+ 
+
+The R package harmonizR will produce harmonisation reports (one report per variable, for each pilot study) as well as the harmonised data dictionaries. The DHOs will be instructed to save the produced reports and data dictionaries and share them with the NFD4Health Use Cases 5.1 and 5.2. 
+
+ 
+
+If variables needed for a pilot project are not available (or are not possible to harmonise) in a study, these variables will be omitted from the data dictionaries and will not be produced by the harmonizR package. 
+
+## 7. First quality control 
+
+The NFDI4Health Use Cases 5.1 and 5.2 will perform a first quality control of the harmonisation process by studying the harmonised data dictionary and the harmonisation reports produced by the R package harmonizR and shared by the DHOs. The following parameters should be controlled to ensure that the harmonisation process was successful: 
+
+
+Harmonised study-specific data dictionary:
+* Containing only the following information (columns): variable names, value type, unit and categories. The information on these columns should correspond to the general harmonised data dictionary generated by NFDI4Health Use Cases 5.1 and 5.2 in Step 3, except for variables that are not available or not harmonisable in a study (row omitted). 
+
+
+Harmonisation reports: 
+* Continuous variables: plausible and expected distributions (minimum, maximum, mean) depending on the nature of the variable and on pre-harmonisation distributions and requested units. 
+
+Adequate categories and expected proportions in each category based on pre-harmonisation characteristics 
+
+## 8. Data upload
+If necessary, DHOs will be contacted to solve issues and repeat the harmonisation process for variables where any discrepancy is identified. 
+
+Data access for analysis will be using Opal/DataSHIELD (Gaye, et al., 2014. https://doi.org/10.1093/ije/dyu188), a federated data analysis approach. When the data have successfully been harmonised, the DHOs will be instructed to upload and import the pilot project-specific harmonised data dictionaries and datasets (both produced with the help of R package harmonizR). A pilot-specific project and table name will be assigned to each study. The DHOs will receive a manual for upload and import to the DHO Opal server prepared by Sofia Siampani (sofiamaria.siampani@mdc-berlin.de), who is the contact within NFDI4Health for analysis infrastructure and troubleshooting. 
+
+Following upload and import, DHOs must set permissions for analysts and share access credentials.
+
+## 9. Second quality control
+
+After upload and import of the respective dataset and once analysts have permission and credentials to connect to the DHO Opal server, data analysts can perform a second quality control to ensure that the data were uploaded correctly and are consistent with the harmonisation reports. 
+
+Specifically, data analysts will control the following: 
+
+There are no discrepancies between the data dictionary uploaded to the Opal server and the harmonised data dictionaries (general from Step 3; study-specific from Step 6). This includes checking: variable name, value type, unit and categories. 
+
+By means of summary functions in DataSHIELD, we will check number of missing values, distributions and frequencies of all variables. 
+
+Any discrepancy or implausibility will be communicated to the DHOs, who will solve any issues. If needed, NFDI4Health T3.7 will be involved for support. 
