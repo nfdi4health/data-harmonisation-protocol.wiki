@@ -13,6 +13,21 @@ at this stage. We will ask DHOs to return the filled template within one-month t
 spreadsheet “Categories” is also part of the Maelstrom template but was removed for the metadata collection. However, representatives of Use Cases 5.1 and 5.2 will complete this 
 information based on the information given by the DHOs in the spreadsheet “Variables”. 
 
+|![image_1a](https://github.com/nfdi4health/data-harmonisation-protocol/assets/104575409/17f08e65-37e1-4755-a8a6-ff7bea3d137d)|![image_1b](https://github.com/nfdi4health/data-harmonisation-protocol/assets/104575409/e83552f9-9a2b-469d-817a-586bdcbcc01d)  |
+| ------------- | ------------- |
+| Fig 1A: “Standard_DataSchema_Metadata.xlsx”, first spreadsheet “Read me” | Fig 1B: “Standard_DataSchema_Metadata.xlsx”, second spreadsheet “Standard DS metadata” |
+| ![image_1c](https://github.com/nfdi4health/data-harmonisation-protocol/assets/104575409/6becfe66-31b9-4c52-be4f-01cc61ceb8ff) | ![image_1d](https://github.com/nfdi4health/data-harmonisation-protocol/assets/104575409/ed81ccd6-4160-4734-87d4-a620802317b0)  |
+| Fig 1C: “Standard_DataSchema_Metadata.xlsx”, third spreadsheet “Variables”|Fig 1D: “Standard_DataSchema_Metadata.xlsx”, fourth spreadsheet “Categories” (for NFDI4Health use only)|
+
+| Action  | Responsible Party |
+| ------------- | ------------- |
+| Share “Standard_DataSchema_Metadata.xlsx” template with responsible person(s) of DHOs together with the harmonisation protocol and define a timeline for returning filled out document. | NFDI4Health  |
+| Fill out the template “Standard_DataSchema_Metadata.xlsx” by entering all relevant variables and their metadata. Return filled out document to NFDI4Health Use Cases 5.1 and 5.2 within one month.  | DHOs  |
+|Exchange on specific questions in case clarity is needed or difficult cases with some variables. | NFDI4Health and DHOs |
+| Fill out “Categories” spreadsheet based on the information provided in “Variables” spreadsheet. | NFDI4Health |
+
+
+
 ## 2. Define harmonisation strategy for each variable (task NFDI4Health) 
 
 Based on the filled template “Standard_DataSchema_Metadata.xlsx” Use Cases 5.1 and 5.2 will evaluate the availability and compatibility of the variables across the studies. The aim of the second excel template “Standard_Data_Processing_Elements_Metadata_Original.xlsx”, provided by Maelstrom, is the processing of the collected variable metadata, so that the R program “harmonizR” can handle the input dataset. We will fill out the second excel template (NFDI4Health). The first two spreadsheets “Read me” and “Standard proc. elem. metadata" will give the necessary instructions on how to fill in the third spreadsheet “Processing elements”. This spreadsheet lists all variables (Data schema – DS variables), which were collected with the first excel template, but provides the so-called processing elements in a format which enables the further processing via harmonizR. For this, harmonization rules must be defined, described in the respective column in this spreadsheet. Because variables may vary across studies, and the needed variables and study population may also differ between the three pilot projects, this excel template will be generated per study and per pilot project. At this stage, additional feedback rounds with the studies will take place as needed to check our entries (DHOs). The Use Cases will send the filled document(s) to the DHOs (one per pilot project the DHO is contributing to) together with all other harmonisation documents (see Step 5). 
