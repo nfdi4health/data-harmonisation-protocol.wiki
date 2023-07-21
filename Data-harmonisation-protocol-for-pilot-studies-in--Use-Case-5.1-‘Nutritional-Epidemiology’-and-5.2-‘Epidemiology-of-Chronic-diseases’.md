@@ -6,11 +6,13 @@ _T5.1 “Use case ‘Nutritional epidemiology’”, T5.2 “Use case ‘Epidemi
 
 **Authors and affiliations:** 
 
-Dr. Franziska Jannasch ([franziska.jannasch@dife.de](mailto:franziska.jannasch@dife.de)), German Institute of Human Nutrition Potsdam-Rehbrücke (DIfE);
+Franziska Jannasch, Matthias Schulze; Department of Molecular Epidemiology, German Institute of Human Nutrition Potsdam-Rehbrücke (DIfE)
 
-Dr. Ines Perrar ([iperrar@uni-bonn.de](mailto:iperrar@uni-bonn.de)), University of Bonn;
+Ines Perrar, Ute Nöthlings; Institute of Nutritional and Food Sciences, Nutritional Epidemiology, University of Bonn
 
-Dr. Carolina Schwedhelm ([carolina.schwedhelm@mdc-berlin.de](mailto:carolina.schwedhelm@mdc-berlin.de)), Max-Delbrück Center for Molecular Medicine in the Helmholtz Association (MDC)
+Carolina Schwedhelm, Katharina Nimptsch, Tobias Pischon; Molecular Epidemiology Research Group, Max-Delbrück Center for Molecular Medicine in the Helmholtz Association (MDC)
+
+**Contact person:** Carolina Schwedhelm ([carolina.schwedhelm@mdc-berlin.de](mailto:carolina.schwedhelm@mdc-berlin.de))
 
 **Version 1.0**
 
