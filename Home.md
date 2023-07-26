@@ -19,6 +19,8 @@ Carolina Schwedhelm, Katharina Nimptsch, Tobias Pischon; Molecular Epidemiology 
 
 **Date:** 22.05.2023
 
+**The work presented herein was made possible through the collaboration with Maelstrom Research (www.maelstrom-research.org) and their data harmonisation approach and tools.**
+
 ## Introduction
 
 The purpose of this document is to guide the data harmonisation for the pilot projects in the
