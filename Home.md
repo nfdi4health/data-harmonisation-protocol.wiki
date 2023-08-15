@@ -14,11 +14,11 @@ _T5.1 “Use case ‘Nutritional epidemiology’”, T5.2 “Use case ‘Epidemi
 
 **Authors and affiliations:** 
 
+Carolina Schwedhelm, Katharina Nimptsch, Tobias Pischon; Molecular Epidemiology Research Group, Max-Delbrück Center for Molecular Medicine in the Helmholtz Association (MDC)
+
 Franziska Jannasch, Matthias Schulze; Department of Molecular Epidemiology, German Institute of Human Nutrition Potsdam-Rehbrücke (DIfE)
 
 Ines Perrar, Ute Nöthlings; Institute of Nutritional and Food Sciences, Nutritional Epidemiology, University of Bonn
-
-Carolina Schwedhelm, Katharina Nimptsch, Tobias Pischon; Molecular Epidemiology Research Group, Max-Delbrück Center for Molecular Medicine in the Helmholtz Association (MDC)
 
 **Contact person:** Carolina Schwedhelm ([carolina.schwedhelm@mdc-berlin.de](mailto:carolina.schwedhelm@mdc-berlin.de))
 
