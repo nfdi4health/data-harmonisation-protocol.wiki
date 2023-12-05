@@ -20,7 +20,7 @@ Franziska Jannasch, Matthias Schulze; Department of Molecular Epidemiology, Germ
 
 Ines Perrar, Ute Nöthlings; Institute of Nutritional and Food Sciences, Nutritional Epidemiology, University of Bonn
 
-**Contact person:** Carolina Schwedhelm ([carolina.schwedhelm@mdc-berlin.de](mailto:carolina.schwedhelm@mdc-berlin.de))
+**Contact person:** Franziska Jannasch ([franziska.jannasch@dife.de](mailto:franziska.jannasch@dife.de))
 
 **Version 1.0**
 
