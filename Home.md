@@ -22,15 +22,16 @@ Ines Perrar, Ute Nöthlings; Institute of Nutritional and Food Sciences, Nutriti
 
 **Contact person:** Franziska Jannasch ([franziska.jannasch@dife.de](mailto:franziska.jannasch@dife.de))
 
-**Version 1.0**
+**Version 1.1**
 
-**Date:** 22.05.2023
+**Date:** 08.11.2024
 
 **The work presented herein was made possible through the collaboration with Maelstrom Research (www.maelstrom-research.org) and their data harmonisation approach and tools.**
 
 ## Introduction
 
-The purpose of this document is to guide the data harmonisation for the pilot projects in the
+The purpose of this document is to guide the data harmonisation for the pilot projects in the 
+
 NFDI4Health Use Cases 5.1 “Nutritional epidemiology” and 5.2 “Epidemiology of chronic 
 diseases”. The document explains in detail the steps that require action both by NFDI4Health 
 (Use Cases 5.1 and 5.2) as well as by the Data Holding Organisations (DHOs). 
@@ -55,7 +56,7 @@ steps:
 ## Steps
 ### Preparation
 #### 1 . Collect metadata of the variables 
-The first step will be the collection of metadata of the variables required for the three pilot 
+The first step will be the collection of metadata of the variables required for the two pilot 
 projects. For this, we modified the excel template “Standard_DataSchema_Metadata.xlsx”
 originally developed by Maelstrom, which on the first two spreadsheets “Read me” and 
 “Standard DS metadata” gives instructions on how to fill out each column in the third 
@@ -85,13 +86,14 @@ information based on the information given by the DHOs in the spreadsheet “Var
 
 #### 2. Define harmonisation strategy for each variable (task NFDI4Health) 
 
-Based on the filled template “Standard_DataSchema_Metadata.xlsx” Use Cases 5.1 and 5.2 will evaluate the availability and compatibility of the variables across the studies. The aim of the second excel template “Standard_Data_Processing_Elements_Metadata_Original.xlsx”, provided by Maelstrom, is the processing of the collected variable metadata, so that the R program “Rmonize” (https://maelstrom-research.github.io/Rmonize-documentation/index.html) can handle the input dataset. We will fill out the second excel template (NFDI4Health). The first two spreadsheets “Read me” and “Standard proc. elem. metadata" will give the necessary instructions on how to fill in the third spreadsheet “Processing elements”. This spreadsheet lists all variables (Data schema – DS variables), which were collected with the first excel template, but provides the so-called processing elements in a format which enables the further processing via Rmonize. For this, harmonisation rules must be defined, described in the respective column in this spreadsheet. Because variables may vary across studies, and the needed variables and study population may also differ between the three pilot projects, this excel template will be generated per study and per pilot project. At this stage, additional feedback rounds with the studies will take place as needed to check our entries (DHOs). The Use Cases will send the filled document(s) to the DHOs (one per pilot project the DHO is contributing to) together with all other harmonisation documents (see Step 5).
+Based on the filled template “Standard_DataSchema_Metadata.xlsx” Use Cases 5.1 and 5.2 will evaluate the availability and compatibility of the variables across the studies. The aim of the second excel template “DPE_{STUDYNAME}_P{X}.xlsx” (e.g. "DPE_ACTIVE_P1", where "P1" refers to Pilot Project 1), is the processing of the collected variable metadata, so that the R program “Rmonize” (https://maelstrom-research.github.io/Rmonize-documentation/index.html) can handle the input dataset. We will fill out the second excel template (NFDI4Health). 
 
-| ![image_2a](https://github.com/nfdi4health/data-harmonisation-protocol/assets/104575409/39fbfa1b-4b16-44a9-945c-3e05a2153e14)  |    ![image_2b](https://github.com/nfdi4health/data-harmonisation-protocol/assets/104575409/9f9cd918-7895-4c85-97f3-9f1039b92720) |
-| ------------- | ------------- |
-|  Fig 2A: ”Standard_Data_Processing_Elements_Metadata...xlsx”,	first spreadsheet “Read Me”	 | Fig 2B: ”Standard_Data_Processing_Elements_Metadata...xlsx”, second spreadsheet “Standard proc. elem. metadata"  |
-| ![image_2c](https://github.com/nfdi4health/data-harmonisation-protocol/assets/104575409/c923fbaf-bf09-4953-afe1-b4d31fb1ee00)  | |
-|Fig 2C: ”Standard_Data_Processing_Elements_Metadata...xlsx”, third spreadsheet “Processing elements” | |
+This spreadsheet lists all variables (Data schema – DS variables), which were collected with the first excel template, but provides the so-called processing elements in a format which enables the further processing via Rmonize. For this, harmonisation rules must be defined, described in the respective column in this spreadsheet. Because variables may vary across studies, and the needed variables and study population may also differ between the two pilot projects, this excel template will be generated per study and per pilot project. At this stage, additional feedback rounds with the studies will take place as needed to check our entries (DHOs). The Use Cases will send the filled document(s) to the DHOs (one per pilot project the DHO is contributing to) together with all other harmonisation documents (see Step 5).
+
+
+|<img width="750" alt="Screenshot 2024-11-08 at 18 05 01" src="https://github.com/user-attachments/assets/f7fb2723-c414-4409-8078-4faa76b588c6">  | 
+| ------------- | 
+| Fig 2: ”DPE_{STUDYNAME}_P{X}.xlsx” |
 
 | Action   | Responsible party  |
 | ------------- | ------------- |
