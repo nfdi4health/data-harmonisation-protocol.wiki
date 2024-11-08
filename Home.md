@@ -98,60 +98,18 @@ collection. However, representatives of Use Cases 5.1 and 5.2 will
 complete this information based on the information given by the DHOs in
 the spreadsheet "Variables".
 
-+-----------------------------------+-----------------------------------+
-| ![image_1a](https://github        | ![image_1b](https://github        |
-| .com/nfdi4health/data-harmonisati | .com/nfdi4health/data-harmonisati |
-| on-protocol/assets/104575409/17f0 | on-protocol/assets/104575409/e835 |
-| 8e65-37e1-4755-a8a6-ff7bea3d137d) | 52f9-9a2b-469d-817a-586bdcbcc01d) |
-+===================================+===================================+
-| Fig 1A:                           | Fig 1B:                           |
-| "St                               | "St                               |
-| andard_DataSchema_Metadata.xlsx", | andard_DataSchema_Metadata.xlsx", |
-| first spreadsheet "Read me"       | second spreadsheet "Standard DS   |
-|                                   | metadata"                         |
-+-----------------------------------+-----------------------------------+
-| ![image_1c](https://github        | ![image_1d](https://github        |
-| .com/nfdi4health/data-harmonisati | .com/nfdi4health/data-harmonisati |
-| on-protocol/assets/104575409/6bec | on-protocol/assets/104575409/ed81 |
-| fe66-31b9-4c52-be4f-01cc61ceb8ff) | ccd6-4160-4734-87d4-a620802317b0) |
-+-----------------------------------+-----------------------------------+
-| Fig 1C:                           | Fig 1D:                           |
-| "St                               | "St                               |
-| andard_DataSchema_Metadata.xlsx", | andard_DataSchema_Metadata.xlsx", |
-| third spreadsheet "Variables"     | fourth spreadsheet "Categories"   |
-|                                   | (for NFDI4Health use only)        |
-+-----------------------------------+-----------------------------------+
+| ![image_1a](https://github%20.com/nfdi4health/data-harmonisati%20on-protocol/assets/104575409/17f0%208e65-37e1-4755-a8a6-ff7bea3d137d) | ![image_1b](https://github%20.com/nfdi4health/data-harmonisati%20on-protocol/assets/104575409/e835%2052f9-9a2b-469d-817a-586bdcbcc01d) |
+|----------------------------------------------------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------|
+| Fig 1A: "St andard_DataSchema_Metadata.xlsx", first spreadsheet "Read me"                                                              | Fig 1B: "St andard_DataSchema_Metadata.xlsx", second spreadsheet "Standard DS metadata"                                                |
+| ![image_1c](https://github%20.com/nfdi4health/data-harmonisati%20on-protocol/assets/104575409/6bec%20fe66-31b9-4c52-be4f-01cc61ceb8ff) | ![image_1d](https://github%20.com/nfdi4health/data-harmonisati%20on-protocol/assets/104575409/ed81%20ccd6-4160-4734-87d4-a620802317b0) |
+| Fig 1C: "St andard_DataSchema_Metadata.xlsx", third spreadsheet "Variables"                                                            | Fig 1D: "St andard_DataSchema_Metadata.xlsx", fourth spreadsheet "Categories" (for NFDI4Health use only)                               |
 
-+-----------------------------------+-----------------------------------+
-| Action                            | Responsible Party                 |
-+===================================+===================================+
-| Share                             | NFDI4Health                       |
-| "S                                |                                   |
-| tandard_DataSchema_Metadata.xlsx" |                                   |
-| template with responsible         |                                   |
-| person(s) of DHOs together with   |                                   |
-| the harmonisation protocol and    |                                   |
-| define a timeline for returning   |                                   |
-| filled out document.              |                                   |
-+-----------------------------------+-----------------------------------+
-| Fill out the template             | DHOs                              |
-| "S                                |                                   |
-| tandard_DataSchema_Metadata.xlsx" |                                   |
-| by entering all relevant          |                                   |
-| variables and their metadata.     |                                   |
-| Return filled out document to     |                                   |
-| NFDI4Health Use Cases 5.1 and 5.2 |                                   |
-| within one month.                 |                                   |
-+-----------------------------------+-----------------------------------+
-| Exchange on specific questions in | NFDI4Health and DHOs              |
-| case clarity is needed or         |                                   |
-| difficult cases with some         |                                   |
-| variables.                        |                                   |
-+-----------------------------------+-----------------------------------+
-| Fill out "Categories" spreadsheet | NFDI4Health                       |
-| based on the information provided |                                   |
-| in "Variables" spreadsheet.       |                                   |
-+-----------------------------------+-----------------------------------+
+| Action                                                                                                                                                                                              | Responsible Party    |
+|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|----------------------|
+| Share "S tandard_DataSchema_Metadata.xlsx" template with responsible person(s) of DHOs together with the harmonisation protocol and define a timeline for returning filled out document.            | NFDI4Health          |
+| Fill out the template "S tandard_DataSchema_Metadata.xlsx" by entering all relevant variables and their metadata. Return filled out document to NFDI4Health Use Cases 5.1 and 5.2 within one month. | DHOs                 |
+| Exchange on specific questions in case clarity is needed or difficult cases with some variables.                                                                                                    | NFDI4Health and DHOs |
+| Fill out "Categories" spreadsheet based on the information provided in "Variables" spreadsheet.                                                                                                     | NFDI4Health          |
 
 #### 2. Define harmonisation strategy for each variable (task NFDI4Health)
 
@@ -180,36 +138,16 @@ filled document(s) to the DHOs (one per pilot project the DHO is
 contributing to) together with all other harmonisation documents (see
 Step 5).
 
-+-----------------------------------+
-| ![image_2c](https://github        |
-| .com/nfdi4health/data-harmonisati |
-| on-protocol/assets/104575409/c923 |
-| fbaf-bf09-4953-afe1-b4d31fb1ee00) |
-+-----------------------------------+
-| Fig 2:                            |
-| "DPE_STUDYNAME_Px.xlsx".xlsx"     |
-+-----------------------------------+
+|                                                                                                                                        |
+|----------------------------------------------------------------------------------------------------------------------------------------|
+| ![image_2c](https://github%20.com/nfdi4health/data-harmonisati%20on-protocol/assets/104575409/c923%20fbaf-bf09-4953-afe1-b4d31fb1ee00) |
+| Fig 2: "DPE_STUDYNAME_Px.xlsx".xlsx"                                                                                                   |
 
-+-----------------------------------+-----------------------------------+
-| Action                            | Responsible party                 |
-+===================================+===================================+
-| Define harmonisation strategy for | NFDI4Health                       |
-| each variable in each study.      |                                   |
-+-----------------------------------+-----------------------------------+
-| Fill out the template             | NFDI4Health                       |
-| "Standard_Data_Processing         |                                   |
-| _Elements_Metadata_Original.xlsx" |                                   |
-| based on the variable-specific    |                                   |
-| metadata provided by the DHOs.    |                                   |
-| The template will be filled out   |                                   |
-| pilot project-specific and        |                                   |
-| study-specific.                   |                                   |
-+-----------------------------------+-----------------------------------+
-| Exchange on specific questions in | NFDI4Health and DHOs              |
-| case clarity is needed or         |                                   |
-| difficult cases with some         |                                   |
-| variables.                        |                                   |
-+-----------------------------------+-----------------------------------+
+| Action                                                                                                                                                                                                                      | Responsible party    |
+|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|----------------------|
+| Define harmonisation strategy for each variable in each study.                                                                                                                                                              | NFDI4Health          |
+| Fill out the template "Standard_Data_Processing \_Elements_Metadata_Original.xlsx" based on the variable-specific metadata provided by the DHOs. The template will be filled out pilot project-specific and study-specific. | NFDI4Health          |
+| Exchange on specific questions in case clarity is needed or difficult cases with some variables.                                                                                                                            | NFDI4Health and DHOs |
 
 #### 3. Prepare data dictionaries
 
@@ -226,16 +164,9 @@ to create the project-specific datasets containing the source variables
 we need to derive the harmonised variables. This needs to be
 study-specific because source variables may differ by study.
 
-+-----------------------------------+-----------------------------------+
-| Action                            | Responsible party                 |
-+===================================+===================================+
-| Prepare data dictionaries:        | NFDI4Health                       |
-| Harmonised data dictionaries      |                                   |
-| (pilot project-specific),         |                                   |
-| Study-specific data dictionary    |                                   |
-| (pilot project-specific and       |                                   |
-| study-specific)                   |                                   |
-+-----------------------------------+-----------------------------------+
+| Action                                                                                                                                                       | Responsible party |
+|--------------------------------------------------------------------------------------------------------------------------------------------------------------|-------------------|
+| Prepare data dictionaries: Harmonised data dictionaries (pilot project-specific), Study-specific data dictionary (pilot project-specific and study-specific) | NFDI4Health       |
 
 #### 4. Prepare overall and study-specific harmonisation guide
 
@@ -247,13 +178,9 @@ process with Rmonize. In case Rmonize does not work in a specific study,
 this report will contain the necessary instructions to harmonise the
 variables in their usual statistical program.
 
-+-----------------------------------+-----------------------------------+
-| Action                            | Responsible party                 |
-+===================================+===================================+
-| Prepare overall and               | NFDI4Health                       |
-| study-specific harmonisation      |                                   |
-| guide (pilot project-specific)    |                                   |
-+-----------------------------------+-----------------------------------+
+| Action                                                                          | Responsible party |
+|---------------------------------------------------------------------------------|-------------------|
+| Prepare overall and study-specific harmonisation guide (pilot project-specific) | NFDI4Health       |
 
 ### Harmonisation
 
@@ -277,15 +204,9 @@ All study-specific material will contain the number of the pilot study
 and the name of the study at the end of the file name (e.g.,
 "Standard_Data_Processing_Elements_Metadata_5.1.1_NAKO.xlsx").
 
-+-----------------------------------+-----------------------------------+
-| Action                            | Responsible party                 |
-+===================================+===================================+
-| Share harmonisation material (a-d | NFDI4Health                       |
-| in Step 5 above) with responsible |                                   |
-| person(s) of DHOs and communicate |                                   |
-| timeline for performing the data  |                                   |
-| harmonisation (Step 6 below).     |                                   |
-+-----------------------------------+-----------------------------------+
+| Action                                                                                                                                                               | Responsible party |
+|----------------------------------------------------------------------------------------------------------------------------------------------------------------------|-------------------|
+| Share harmonisation material (a-d in Step 5 above) with responsible person(s) of DHOs and communicate timeline for performing the data harmonisation (Step 6 below). | NFDI4Health       |
 
 #### 6. Data harmonisation (task DHOs)
 
@@ -317,28 +238,12 @@ If variables needed for a pilot project are not available (or are not
 possible to harmonise) in a study, these variables will be omitted from
 the data dictionaries and will not be produced by the Rmonize package.
 
-+-----------------------------------+-----------------------------------+
-| Action                            | Responsible party                 |
-+===================================+===================================+
-| Prepare dataset per pilot project | DHOs                              |
-| with only the required variables, |                                   |
-| according to the provided         |                                   |
-| study-specific data dictionary.   |                                   |
-+-----------------------------------+-----------------------------------+
-| Upload the dataset created and    | DHOs                              |
-| the processing elements           |                                   |
-| spreadsheet into R and run        |                                   |
-| Rmonize package.                  |                                   |
-+-----------------------------------+-----------------------------------+
-| Feedback round/troubleshooting    | NFDI4Health and DHOs              |
-+-----------------------------------+-----------------------------------+
-| Save variable-specific            | DHOs                              |
-| harmonisation reports and         |                                   |
-| harmonised data dictionary        |                                   |
-| generated by Rmonize and share    |                                   |
-| with NFDI4Health Use Cases 5.1    |                                   |
-| and 5.2.                          |                                   |
-+-----------------------------------+-----------------------------------+
+| Action                                                                                                                                             | Responsible party    |
+|----------------------------------------------------------------------------------------------------------------------------------------------------|----------------------|
+| Prepare dataset per pilot project with only the required variables, according to the provided study-specific data dictionary.                      | DHOs                 |
+| Upload the dataset created and the processing elements spreadsheet into R and run Rmonize package.                                                 | DHOs                 |
+| Feedback round/troubleshooting                                                                                                                     | NFDI4Health and DHOs |
+| Save variable-specific harmonisation reports and harmonised data dictionary generated by Rmonize and share with NFDI4Health Use Cases 5.1 and 5.2. | DHOs                 |
 
 #### 7. First quality control
 
@@ -362,29 +267,11 @@ variable and on pre-harmonisation distributions and requested units.
 Adequate categories and expected proportions in each category based on
 pre-harmonisation characteristics
 
-+-----------------------------------+-----------------------------------+
-| Action                            | Responsible party                 |
-+===================================+===================================+
-| Controlling that the              | NFDI4Health                       |
-| study-specific harmonised data    |                                   |
-| dictionary produced by Rmonize    |                                   |
-| matches the one generated by      |                                   |
-| NFDI4Health Use Cases 5.1 and 5.2 |                                   |
-| in Step 3.                        |                                   |
-+-----------------------------------+-----------------------------------+
-| Examining the variable-specific   | NFDI4Health                       |
-| harmonisation reports produced by |                                   |
-| Rmonize and ensuring that         |                                   |
-| categories and distributions of   |                                   |
-| harmonised variables are          |                                   |
-| plausible and match expectations. |                                   |
-+-----------------------------------+-----------------------------------+
-| In case of discrepancies, DHOs    | NFDI4Health                       |
-| will be contacted to solve        |                                   |
-| issues. If needed, harmonisation  |                                   |
-| process may be repeated for       |                                   |
-| discrepant variables.             |                                   |
-+-----------------------------------+-----------------------------------+
+| Action                                                                                                                                                                                 | Responsible party |
+|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-------------------|
+| Controlling that the study-specific harmonised data dictionary produced by Rmonize matches the one generated by NFDI4Health Use Cases 5.1 and 5.2 in Step 3.                           | NFDI4Health       |
+| Examining the variable-specific harmonisation reports produced by Rmonize and ensuring that categories and distributions of harmonised variables are plausible and match expectations. | NFDI4Health       |
+| In case of discrepancies, DHOs will be contacted to solve issues. If needed, harmonisation process may be repeated for discrepant variables.                                           | NFDI4Health       |
 
 #### 8. Data upload
 
@@ -410,18 +297,11 @@ troubleshooting.
 Following upload and import, DHOs must set permissions for analysts and
 share access credentials.
 
-+-----------------------------------+-----------------------------------+
-| Action                            | Responsible party                 |
-+===================================+===================================+
-| Upload and import of harmonised   | DHOs                              |
-| data dictionary and dataset per   |                                   |
-| pilot project                     |                                   |
-+-----------------------------------+-----------------------------------+
-| Feedback round/troubleshooting    | NFDI4Health and DHOs              |
-+-----------------------------------+-----------------------------------+
-| Set permissions for data analysts | DHOs                              |
-| per pilot project                 |                                   |
-+-----------------------------------+-----------------------------------+
+| Action                                                                        | Responsible party    |
+|-------------------------------------------------------------------------------|----------------------|
+| Upload and import of harmonised data dictionary and dataset per pilot project | DHOs                 |
+| Feedback round/troubleshooting                                                | NFDI4Health and DHOs |
+| Set permissions for data analysts per pilot project                           | DHOs                 |
 
 #### 9. Second quality control
 
@@ -445,17 +325,8 @@ Any discrepancy or implausibility will be communicated to the DHOs, who
 will solve any issues. If needed, NFDI4Health T3.7 will be involved for
 support.
 
-+-----------------------------------+-----------------------------------+
-| Action                            | Responsible party                 |
-+===================================+===================================+
-| Checking there are no             | NFDI4Health                       |
-| discrepancies in data dictionary  |                                   |
-| uploaded to Opal                  |                                   |
-+-----------------------------------+-----------------------------------+
-| Checking plausibility of values   | NFDI4Health                       |
-| using summary functions in        |                                   |
-| DataSHIELD (checking missingness, |                                   |
-| distributions and frequencies).   |                                   |
-+-----------------------------------+-----------------------------------+
-| Feedback round/troubleshooting    | NFDI4Health and DHOs              |
-+-----------------------------------+-----------------------------------+
+| Action                                                                                                                       | Responsible party    |
+|------------------------------------------------------------------------------------------------------------------------------|----------------------|
+| Checking there are no discrepancies in data dictionary uploaded to Opal                                                      | NFDI4Health          |
+| Checking plausibility of values using summary functions in DataSHIELD (checking missingness, distributions and frequencies). | NFDI4Health          |
+| Feedback round/troubleshooting                                                                                               | NFDI4Health and DHOs |
