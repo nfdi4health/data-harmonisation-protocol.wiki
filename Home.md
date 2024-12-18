@@ -111,13 +111,13 @@ Based on this, we will also prepare data dictionaries "DD_{STUDYNAME}_P{X}.xlsx"
 | ------------- | ------------- |
 |Prepare data dictionaries: Dataschema (pilot project-specific), Study-specific data dictionary (pilot project-specific and study-specific) | NFDI4Health  |
 
-#### 4. Prepare overall and study-specific harmonisation guide   
+#### 4. Prepare study-specific harmonisation script 
 
-After we have received all the necessary information about the variables from the studies, a harmonisation guide will be created. Each DHO will receive a study-specific guide containing a list of all variables to be harmonised per pilot project and documentation of the harmonisation process with Rmonize. In case Rmonize does not work in a specific study, this report will contain the necessary instructions to harmonise the variables in their usual statistical program. 
+After we have received all the necessary information about the variables from the studies, a harmonisation script will be created. Each DHO will receive a study-specific script containing the harmonisation process with Rmonize.
 
 | Action  | Responsible party |
 | ------------- | ------------- |
-| Prepare overall and study-specific harmonisation guide (pilot project-specific)  | NFDI4Health  | 
+| Prepare study-specific harmonisation script "{STUDYNAME}_P{X}.R" | NFDI4Health  | 
 
 ### Harmonisation
 
@@ -125,13 +125,13 @@ After we have received all the necessary information about the variables from th
 
 The following material created previously and described in the preparation section constitute harmonisation material and will be sent to the data manager or responsible person for the data harmonisation of each DHO: 
 
-Pilot- and study-specific processing elements spreadsheets: “DPE_{STUDYNAME}_P{X}.xlsx” (see Step 2)  
+a. Pilot- and study-specific processing elements spreadsheets: “DPE_{STUDYNAME}_P{X}.xlsx” (see Step 2)  
 
-Pilot- and study-specific data dictionaries: "Dataschema_P{X}" and "DD_{STUDYNAME}_P{X}.xlsx" (see Step 3) 
+b. Pilot- and study-specific data dictionaries: "Dataschema_P{X}" and "DD_{STUDYNAME}_P{X}.xlsx" (see Step 3) 
 
-Pilot- and study-specific harmonisation guides (see Step 4)  
+c. Pilot- and study-specific harmonisation script "{STUDYNAME}_P{X}.R" (see Step 4)  
 
-Instructions for using the R package Rmonize (adapted from Maelstrom and including links with all necessary resources) 
+d. Video with instructions for running Rmonize.
 
 All study-specific material will contain the name of the study and the number of the pilot study the at the end of the file name (e.g., “DPE_ACTIVE_P1.xlsx”).
 
@@ -141,7 +141,7 @@ All study-specific material will contain the name of the study and the number of
 
 #### 6. Data harmonisation (task DHOs) 
 
-DHOs will first prepare a dataset per pilot project including only the variables needed to conduct the pilot projects (provided in the pilot- and study-specific data dictionaries). In these created datasets, the variable names, value Type, units and categories should match those reported on the Dataschema. These datasets will then be the starting point for the data harmonisation. 
+DHOs will first prepare a dataset per pilot project including only the variables needed to conduct the pilot projects (provided in the pilot- and study-specific data dictionaries). In these created datasets, the variable names, value Type, units and categories should match those reported on the "Dataschema_P{X}". These datasets will then be the starting point for the data harmonisation. 
 
  
 
