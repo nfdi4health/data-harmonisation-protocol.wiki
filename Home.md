@@ -98,18 +98,18 @@ This spreadsheet lists all variables (Data schema – DS variables), which were 
 | Action   | Responsible party  |
 | ------------- | ------------- |
 | Define harmonisation strategy for each variable in each study.  | NFDI4Health   |
-| Fill out the template “Standard_Data_Processing_Elements_Metadata_Original.xlsx” based on the variable-specific metadata provided by the DHOs. The template will be filled out pilot project-specific and study-specific.   | NFDI4Health   |
+| Fill out the template “DPE_{STUDYNAME}_P{X}.xlsx” based on the variable-specific metadata provided by the DHOs. The template will be filled out pilot project-specific and study-specific.   | NFDI4Health   |
 |Exchange on specific questions in case clarity is needed or difficult cases with some variables.| NFDI4Health and DHOs |
 
 #### 3. Prepare data dictionaries 
 
-We will prepare a harmonised data dictionary (included variables will be represented in the produced dataset after harmonisation with Rmonize). It can serve as an overview but also later for controlling against the data dictionary produced by Rmonize – to make sure the dataset is exactly as we need it. 
+We will prepare the Dataschema "Dataschema_P{X}", which is the harmonized data dictionary(included variables will be represented in the produced dataset after harmonisation with Rmonize). It can serve as an overview but also later for controlling against the data dictionary produced by Rmonize – to make sure the dataset is exactly as we need it. 
 
-Based on this, we will also prepare data dictionaries, specific to each pilot project and each study (this would give the DHOs guidance on the data that they have to feed into Rmonize). These will be needed by DHOs to create the project-specific datasets containing the source variables we need to derive the harmonised variables. This needs to be study-specific because source variables may differ by study. 
+Based on this, we will also prepare data dictionaries "DD_{STUDYNAME}_P{X}.xlsx", specific to each pilot project and each study (this would give the DHOs guidance on the data that they have to feed into Rmonize). These will be needed by DHOs to create the project-specific datasets containing the source variables we need to derive the harmonised variables. This needs to be study-specific because source variables may differ by study. 
 
 | Action | Responsible party |
 | ------------- | ------------- |
-|Prepare data dictionaries: Harmonised data dictionaries (pilot project-specific), Study-specific data dictionary (pilot project-specific and study-specific) | NFDI4Health  |
+|Prepare data dictionaries: Dataschema (pilot project-specific), Study-specific data dictionary (pilot project-specific and study-specific) | NFDI4Health  |
 
 #### 4. Prepare overall and study-specific harmonisation guide   
 
@@ -125,15 +125,15 @@ After we have received all the necessary information about the variables from th
 
 The following material created previously and described in the preparation section constitute harmonisation material and will be sent to the data manager or responsible person for the data harmonisation of each DHO: 
 
-Pilot- and study-specific processing elements spreadsheets (see Step 2)  
+Pilot- and study-specific processing elements spreadsheets: “DPE_{STUDYNAME}_P{X}.xlsx” (see Step 2)  
 
-Pilot- and study-specific data dictionaries (see Step 3) 
+Pilot- and study-specific data dictionaries: "Dataschema_P{X}" and "DD_{STUDYNAME}_P{X}.xlsx" (see Step 3) 
 
 Pilot- and study-specific harmonisation guides (see Step 4)  
 
 Instructions for using the R package Rmonize (adapted from Maelstrom and including links with all necessary resources) 
 
-All study-specific material will contain the number of the pilot study and the name of the study at the end of the file name (e.g., “Standard_Data_Processing_Elements_Metadata_5.1.1_NAKO.xlsx”).
+All study-specific material will contain the name of the study and the number of the pilot study the at the end of the file name (e.g., “DPE_ACTIVE_P1.xlsx”).
 
 | Action  | Responsible party |
 | ------------- | ------------- |
@@ -141,7 +141,7 @@ All study-specific material will contain the number of the pilot study and the n
 
 #### 6. Data harmonisation (task DHOs) 
 
-DHOs will first prepare a dataset per pilot project including only the variables needed to conduct the pilot projects (provided in the pilot- and study-specific data dictionaries). In these created datasets, the variable names, value Type, units and categories should match those reported on the first excel template “Standard_DataSchema_Metadata.xlsx”. These datasets will then be the starting point for the data harmonisation. 
+DHOs will first prepare a dataset per pilot project including only the variables needed to conduct the pilot projects (provided in the pilot- and study-specific data dictionaries). In these created datasets, the variable names, value Type, units and categories should match those reported on the Dataschema. These datasets will then be the starting point for the data harmonisation. 
 
  
 
