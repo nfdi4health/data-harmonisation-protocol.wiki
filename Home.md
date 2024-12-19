@@ -22,9 +22,9 @@ Ines Perrar, Ute Nöthlings; Institute of Nutritional and Food Sciences, Nutriti
 
 **Contact person:** Franziska Jannasch ([franziska.jannasch@dife.de](mailto:franziska.jannasch@dife.de))
 
-**Version 1.1**
+**Version 2.0**
 
-**Date:** 08.11.2024
+**Date:** 19.12.2024
 
 **The work presented herein was made possible through the collaboration with Maelstrom Research (www.maelstrom-research.org) and their data harmonisation approach and tools.**
 
