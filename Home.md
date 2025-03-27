@@ -101,7 +101,7 @@ This spreadsheet lists all variables (Data schema – DS variables), which were 
 
 #### 3. Prepare data dictionaries 
 
-We will prepare the Dataschema "Dataschema_P{X}", which is the harmonized data dictionary (included variables will be represented in the produced dataset after harmonisation with Rmonize). It can serve as an overview but also later for controlling against the data dictionary produced by Rmonize – to make sure the dataset is exactly as we need it. 
+We will prepare the Dataschema "Dataschema_P{X}", which is the harmonised data dictionary (included variables will be represented in the produced dataset after harmonisation with Rmonize). It can serve as an overview but also later for controlling against the data dictionary produced by Rmonize – to make sure the dataset is exactly as we need it. 
 
 Based on this, we will also prepare data dictionaries "DD_{STUDYNAME}_P{X}.xlsx", specific to each pilot project and each study (this would give the DHOs guidance on the data that they have to feed into Rmonize). These will be needed by DHOs to create the project-specific datasets containing the source variables we need to derive the harmonised variables. This needs to be study-specific because source variables may differ by study. 
 
@@ -143,7 +143,7 @@ DHOs will first prepare a dataset per pilot project including only the variables
 
  
 
-DHOs will then follow the instructions for data harmonisation with the R package Rmonize and will use the datasets created above as the basis for the harmonisation. The harmonisation will be performed by pilot project by uploading the corresponding dataset and processing elements spreadsheet into R and running the R package. The NFDI4Health Use Cases 5.1 and 5.2 will be available for feedback rounds in case of troubleshooting. If for any reason the harmonisation is not working using Rmonize, the study-specific harmonisation guide may be used to perform manual harmonisation. 
+DHOs will then follow the instructions for data harmonisation with the R package Rmonize and will use the datasets created above as the basis for the harmonisation. The harmonisation will be performed per pilot project by executing the provided R Scripts which import the corresponding datasets and Rmonize spreadsheets, and conduct the relevant Rmonize transformations. The NFDI4Health Use Cases 5.1 and 5.2 will be available for feedback rounds in case of troubleshooting. If for any reason the harmonisation is not working using Rmonize, the study-specific harmonisation guide may be used to perform manual harmonisation. 
 
  
 
